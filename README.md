@@ -60,6 +60,11 @@ The system supports normal Wi-Fi connectivity and creates its own Wi-Fi access p
 | Smartphone or Computer            |           1 | Access the web dashboard             |
 
 ---
+## 🔌 Wiring Diagram
+
+The following diagram shows the connections between the ESP32, DHT11/DHT22 sensor, and SSD1306 OLED display.
+
+![ESP32 Smart Room Monitor Wiring Diagram](Images/Wiring%20Diagram.png)
 
 ## 🔌 Circuit Connections
 
