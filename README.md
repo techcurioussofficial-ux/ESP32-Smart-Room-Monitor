@@ -18,6 +18,11 @@ Build your own IoT-based Smart Room Monitor that displays environmental readings
 ---
 
 ## 📌 Project Overview
+## 📸 Project Setup
+
+Here is the complete hardware setup of the ESP32 Smart Room Monitor.
+
+![Smart Room Monitor Setup](Smart%20Room%20Monitor%20Setup.png)
 
 The ESP32 Smart Room Monitor is an IoT-based electronics project designed to measure room temperature and relative humidity in real time.
 
@@ -153,7 +158,11 @@ If you are using a DHT22 sensor, change it to:
 ```
 
 ---
+## 📱 Mobile Dashboard Preview
 
+The dashboard displays live temperature, humidity, graphs, and temperature statistics.
+
+![Mobile Dashboard](Mobile%20Dashboard.png)
 ## 📱 Accessing the Live Mobile Dashboard
 
 After uploading the firmware:
