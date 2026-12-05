@@ -69,8 +69,16 @@ The system supports normal Wi-Fi connectivity and creates its own Wi-Fi access p
 
 The following diagram shows the connections between the ESP32, DHT11/DHT22 sensor, and SSD1306 OLED display.
 ![ESP32 Smart Room Monitor Wiring Diagram](Wiring%20Diagram.png)
-## 🔌 Circuit Connections
 
+## 🏭 PCB Design & Manufacturing
+
+For projects that require custom PCBs, JLCPCB offers [PCB Layout Services](https://jlcpcb.com?from=tclo) to help turn circuit schematics into manufacturing-ready PCB files.
+
+The completed files can then be used to order PCB fabrication or assembly through JLCPCB.
+
+New users can get up to **$123 in coupons** after registration. You can also claim an additional discount coupon for the PCB Layout Service through the [JLCPCB Coupon Center](https://jlcpcb.com/coupon-center?from=tclo_coupon).
+
+## 🔌 Circuit Connections
 ### 1. DHT11 / DHT22 Sensor
 
 | Sensor Pin | ESP32 Pin                                   |
