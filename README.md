@@ -72,11 +72,10 @@ The following diagram shows the connections between the ESP32, DHT11/DHT22 senso
 
 ## 🏭 PCB Design & Manufacturing
 
-For projects that require custom PCBs, JLCPCB offers [PCB Layout Services](https://jlcpcb.com?from=tclo) to help turn circuit schematics into manufacturing-ready PCB files.
+For projects that require custom PCBs, [JLCPCB's PCB Layout Service](https://jlcpcb.com/?from=tclo) can save you the hassle of handling component placement and routing yourself. Their team can help turn your schematic into manufacturing-ready PCB files, reducing the risk of design mistakes and rework.
 
-The completed files can then be used to order PCB fabrication or assembly through JLCPCB.
+Once completed, you can order PCB fabrication or assembly directly through JLCPCB. New users can get up to $123 in coupons after registration, plus an [additional discount coupon](https://jlcpcb.com/coupon-center?from=tclo_coupon) for the PCB Layout Service.
 
-New users can get up to **$123 in coupons** after registration. You can also claim an additional discount coupon for the PCB Layout Service through the [JLCPCB Coupon Center](https://jlcpcb.com/coupon-center?from=tclo_coupon).
 
 ## 🔌 Circuit Connections
 ### 1. DHT11 / DHT22 Sensor
